@@ -1,6 +1,6 @@
 +++
 title = "新しい「公共」入門"
-date = "2026-12-1"
+date = "2026-12-01"
 author = "山本圭"
 draft = false
 url = "/book-log/book44/"
